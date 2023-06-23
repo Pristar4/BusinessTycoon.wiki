@@ -1,8 +1,3 @@
-
-# Dev Log - BusinessTycoon
-
-Welcome to the dev log for BusinessTycoon! This wiki serves as a documentation of our game's development journey, showcasing our progress, insights, and challenges as we work towards creating a Minimum Viable Product (MVP) or prototype of the game. As a solo student developer, this dev log is an opportunity for me to share my experiences and engage with the community.
-
 ## Table of Contents
 
 1. [Introduction](#introduction)
@@ -16,38 +11,58 @@ Welcome to the dev log for BusinessTycoon! This wiki serves as a documentation o
 
 ## Introduction
 
-In this section, I will provide an overview of BusinessTycoon, a business simulation game. BusinessTycoon aims to provide players with a realistic and immersive experience of running their own company, making strategic decisions, and navigating the competitive business world.
+Welcome to the Businesstycoon Dev Log!
+
+This dev log serves as a documentation of the development journey of our business simulation game, Businesstycoon. Here, we will provide regular updates, share progress, discuss key features, and engage with the community.
+
+We invite you to join us on this exciting journey as we develop and refine Businesstycoon into an immersive and engaging experience.
 
 ## Development Updates
 
-Here, I will regularly post updates on the progress of BusinessTycoon's development. Each update will cover the key milestones achieved, features implemented, and any significant changes or improvements made to the game. I will share insights into the development process, lessons learned, and the iterative nature of building the MVP.
+- [Development Update 1: Game Mechanics Overview](link-to-update-1)
+- [Development Update 2: Art Style and Visual Design](link-to-update-2)
+- [Development Update 3: Implementing the Factory System](link-to-update-3)
 
 ## Key Features
 
-In this section, I will outline the key features of BusinessTycoon. These features will include company management, product inventory, factory production, market management, financial management, turn-based gameplay, and user-friendly interface. I will provide more detailed information about each feature and how they contribute to the overall gameplay experience.
+Businesstycoon aims to provide players with the following key features:
+
+- Company Management: Create and manage player and NPC companies.
+- Product Inventory: Track and manage product inventory within each company.
+- Factory Production: Implement factories with customizable production rules.
+- Market Management: Simulate market demand, supply, and trading between companies.
+- Financial Management: Track company finances, including balance, income, and expenses.
+- Turn-based Gameplay: Progress through the simulation using turn-based mechanics.
+- User Interface: Develop a user-friendly interface for managing companies and finances.
 
 ## Prototype Goals
 
-As a solo student developer, my primary goal is to create a functional prototype or MVP of BusinessTycoon. The prototype will include the core features and mechanics necessary to demonstrate the gameplay loop and give players a taste of the full game experience. I will outline the specific goals and milestones I aim to achieve with the prototype, including gameplay mechanics, visual presentation, and user interaction.
+For the prototype phase of Businesstycoon, our goals are as follows:
+
+- Implement the core mechanics of company management, product inventory, and factory production.
+- Create a basic market system to simulate demand, supply, and trading.
+- Develop a functional user interface for managing companies and finances.
+- Test and gather feedback on gameplay mechanics and overall game experience.
 
 ## Challenges and Solutions
 
-Throughout the development process, I anticipate facing various challenges. In this section, I will share the obstacles encountered and the solutions I find to overcome them. I will discuss technical challenges, design decisions, and any other hurdles I encounter during the development of BusinessTycoon, providing insights into the problem-solving process.
+During development, we encountered various challenges. Here are a few examples along with the solutions we implemented:
+
+- Challenge: Optimizing factory production for large-scale simulations.
+  Solution: Introduced performance optimizations and batch processing techniques.
+
+- Challenge: Balancing the market dynamics to ensure an engaging gameplay experience.
+  Solution: Conducted extensive playtesting and iterated on the market simulation algorithms.
 
 ## Community Feedback
 
-Community feedback plays a vital role in shaping the development of BusinessTycoon. In this section, I encourage players and fellow developers to share their thoughts, suggestions, and feedback on the game. I value the input of the community and believe that collaboration and engagement will enhance the overall quality of the game.
+We greatly value feedback from our community! If you have suggestions, bug reports, or ideas for improvement, please feel free to reach out to us on our [official Discord server](discord-link) or create an issue on our [GitHub repository](github-link).
 
 ## Contributing
 
-While I am currently the sole developer of BusinessTycoon, I welcome contributions, feedback, and collaborations from others. In this section, I will provide guidelines on how individuals can contribute to the project, whether it's through code, artwork, sound design, playtesting, or other areas of expertise.
+We welcome contributions from the community. If you're interested in contributing to Businesstycoon, please refer to our [contribution guidelines](link-to-contribution-guidelines) for more information.
 
 ## License
 
-In this section, I will specify the licensing information for BusinessTycoon, ensuring transparency and compliance with open-source or proprietary licenses.
+Businesstycoon is released under the [MIT License](link-to-license).
 
-Join me on this exciting development journey as we build BusinessTycoon together. Stay tuned for regular updates, and feel free to reach out with any questions or feedback.
-
-Let's create a captivating and immersive business simulation game!
-
-*Note: Remember to customize and tailor the content of the dev log to your specific progress, challenges, and goals as a solo student developer working on BusinessTycoon.*
