@@ -19,9 +19,7 @@ We invite you to join us on this exciting journey as we develop and refine busin
 
 ## Development Updates
 
-- [Development Update 1: Game Mechanics Overview](link-to-update-1)
-- [Development Update 2: Art Style and Visual Design](link-to-update-2)
-- [Development Update 3: Implementing the Factory System](link-to-update-3)
+- [Development Update 0: Current State](link-to-update-0)
 
 ## Key Features
 
