@@ -11,11 +11,11 @@
 
 ## Introduction
 
-Welcome to the Businesstycoon Dev Log!
+Welcome to the businessTycoon Dev Log!
 
-This dev log serves as a documentation of the development journey of our business simulation game, Businesstycoon. Here, we will provide regular updates, share progress, discuss key features, and engage with the community.
+This dev log serves as a documentation of the development journey of our business simulation game, businessTycoon. Here, we will provide regular updates, share progress, discuss key features, and engage with the community.
 
-We invite you to join us on this exciting journey as we develop and refine Businesstycoon into an immersive and engaging experience.
+We invite you to join us on this exciting journey as we develop and refine businessTycoon into an immersive and engaging experience.
 
 ## Development Updates
 
@@ -25,24 +25,24 @@ We invite you to join us on this exciting journey as we develop and refine Busin
 
 ## Key Features
 
-Businesstycoon aims to provide players with the following key features:
+businessTycoon aims to provide players with the following key features:
 
-- Company Management: Create and manage player and NPC companies.
-- Product Inventory: Track and manage product inventory within each company.
-- Factory Production: Implement factories with customizable production rules.
-- Market Management: Simulate market demand, supply, and trading between companies.
-- Financial Management: Track company finances, including balance, income, and expenses.
-- Turn-based Gameplay: Progress through the simulation using turn-based mechanics.
-- User Interface: Develop a user-friendly interface for managing companies and finances.
+- [ ] Company Management: Create and manage player and NPC companies.
+- [ ] Product Inventory: Track and manage product inventory within each company.
+- [ ] Factory Production: Implement factories with customizable production rules.
+- [ ] Market Management: Simulate market demand, supply, and trading between companies.
+- [ ] Financial Management: Track company finances, including balance, income, and expenses.
+- [ ] Turn-based Gameplay: Progress through the simulation using turn-based mechanics.
+- [ ] User Interface: Develop a user-friendly interface for managing companies and finances.
 
 ## Prototype Goals
 
-For the prototype phase of Businesstycoon, our goals are as follows:
+For the prototype phase of businessTycoon, our goals are as follows:
 
-- Implement the core mechanics of company management, product inventory, and factory production.
-- Create a basic market system to simulate demand, supply, and trading.
-- Develop a functional user interface for managing companies and finances.
-- Test and gather feedback on gameplay mechanics and overall game experience.
+- [ ] Implement the core mechanics of company management, product inventory, and factory production.
+- [ ] Create a basic market system to simulate demand, supply, and trading.
+- [ ] Develop a functional user interface for managing companies and finances.
+- [ ] Test and gather feedback on gameplay mechanics and overall game experience.
 
 ## Challenges and Solutions
 
@@ -60,9 +60,8 @@ We greatly value feedback from our community! If you have suggestions, bug repor
 
 ## Contributing
 
-We welcome contributions from the community. If you're interested in contributing to Businesstycoon, please refer to our [contribution guidelines](link-to-contribution-guidelines) for more information.
+We welcome contributions from the community. If you're interested in contributing to businessTycoon, please refer to our [contribution guidelines](link-to-contribution-guidelines) for more information.
 
 ## License
 
-Businesstycoon is released under the [MIT License](link-to-license).
-
+businessTycoon is released under the [MIT License](link-to-license).
