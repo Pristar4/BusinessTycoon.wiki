@@ -30,16 +30,16 @@ businessTycoon aims to provide players with the following key features:
 - [ ] Factory Production: Implement factories with customizable production rules.
 - [ ] Market Management: Simulate market demand, supply, and trading between companies.
 - [ ] Financial Management: Track company finances, including balance, income, and expenses.
-- [ ] Turn-based Gameplay: Progress through the simulation using turn-based mechanics.
-- [ ] User Interface: Develop a user-friendly interface for managing companies and finances.
+- [x] Turn-based Gameplay: Progress through the simulation using turn-based mechanics.
+- [x] User Interface: Develop a user-friendly interface for managing companies and finances.
 
 ## Prototype Goals
 
 For the prototype phase of businessTycoon, our goals are as follows:
 
 - [ ] Implement the core mechanics of company management, product inventory, and factory production.
-- [ ] Create a basic market system to simulate demand, supply, and trading.
-- [ ] Develop a functional user interface for managing companies and finances.
+- [x] Create a basic market system to simulate demand, supply, and trading.
+- [x] Develop a functional user interface for managing companies and finances.
 - [ ] Test and gather feedback on gameplay mechanics and overall game experience.
 
 ## Challenges and Solutions
@@ -54,7 +54,7 @@ During development, we encountered various challenges. Here are a few examples a
 
 ## Community Feedback
 
-We greatly value feedback from our community! If you have suggestions, bug reports, or ideas for improvement, please feel free to reach out to us on our [official Discord server](discord-link) or create an issue on our [GitHub repository](github-link).
+We greatly value feedback from our community! If you have suggestions, bug reports, or ideas for improvement, please feel free to create an issue on our [GitHub repository](github-link).
 
 ## Contributing
 
