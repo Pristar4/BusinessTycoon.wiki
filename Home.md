@@ -62,4 +62,4 @@ We welcome contributions from the community. If you're interested in contributin
 
 ## License
 
-businessTycoon is released under the [MIT License](link-to-license).
+businessTycoon is released under the [MIT License](https://github.com/Pristar4/BuisnessTycoon/blob/main/LICENSE).
