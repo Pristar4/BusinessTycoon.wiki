@@ -54,7 +54,7 @@ During development, we encountered various challenges. Here are a few examples a
 
 ## Community Feedback
 
-We greatly value feedback from our community! If you have suggestions, bug reports, or ideas for improvement, please feel free to create an issue on our [GitHub repository](github-link).
+We greatly value feedback from our community! If you have suggestions, bug reports, or ideas for improvement, please feel free to create an issue on our [GitHub repository](https://github.com/Pristar4/BuisnessTycoon/issues/new/choose).
 
 ## Contributing
 
